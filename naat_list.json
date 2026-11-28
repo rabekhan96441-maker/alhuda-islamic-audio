@@ -2,33 +2,33 @@
   "naats": [
     {
       "id": 1,
-      "title": "Likha Hai Ek Zaifa Thi",
-      "url": "https://raw.githubusercontent.com/rabekhan96441-maker/alhuda-islamic-audio/main/Likha_H_Ek_Zaifa_Thi.mp3"
-    },
-    {
-      "id": 2,
       "title": "Main Haq Baat Duniya Ko Batla Raha Hun",
       "url": "https://raw.githubusercontent.com/rabekhan96441-maker/alhuda-islamic-audio/main/Main%20Haq%20Baat%20Duniya%20Ko%20Batla%20Raha%20Hun%20.mp3"
     },
     {
-      "id": 3,
+      "id": 2,
       "title": "Maula Ya Salli Wa Sallim",
       "url": "https://raw.githubusercontent.com/rabekhan96441-maker/alhuda-islamic-audio/main/Maula%20Ya%20Salli%20Wa%20Sallim%20Naat.mp3"
     },
     {
-      "id": 4,
+      "id": 3,
       "title": "Meri Maa Pyari Maa",
       "url": "https://raw.githubusercontent.com/rabekhan96441-maker/alhuda-islamic-audio/main/Meri%20Maa%20Pyari%20maa.DAT.mp3"
     },
     {
-      "id": 5,
+      "id": 4,
       "title": "Qalbe Musaffa Khulq e Muzakka",
       "url": "https://raw.githubusercontent.com/rabekhan96441-maker/alhuda-islamic-audio/main/Qalbe%20Musaffa%20Khulq%20e%20Muzakka%20Naat.mp3"
     },
     {
-      "id": 6,
+      "id": 5,
       "title": "Unke Rukhsar Par",
       "url": "https://raw.githubusercontent.com/rabekhan96441-maker/alhuda-islamic-audio/main/Unke%20Rukhsar%20Par%20Naat.mp3"
+    },
+    {
+      "id": 6,
+      "title": "Likha Hai Ek Zaifa Thi",
+      "url": "https://raw.githubusercontent.com/rabekhan96441-maker/alhuda-islamic-audio/main/Likha_H_Ek_Zaifa_Thi.mp3"
     },
     {
   "id": 7,
