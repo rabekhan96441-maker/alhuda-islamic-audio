@@ -1,0 +1,19 @@
+{
+  "naats": [
+    {
+      "id": 1,
+      "title": "Yahan Original Naat Name Likhein",
+      "url": "https://raw.githubusercontent.com/rabekhan96441-maker/alhuda-islamic-audio/main/naat_01.mp3"
+    },
+    {
+      "id": 2,
+      "title": "Yahan Second Naat Name Likhein",
+      "url": "https://raw.githubusercontent.com/rabekhan96441-maker/alhuda-islamic-audio/main/naat_02.mp3"
+    },
+    {
+      "id": 3,
+      "title": "Yahan Third Naat Name Likhein",
+      "url": "https://raw.githubusercontent.com/rabekhan96441-maker/alhuda-islamic-audio/main/naat_03.mp3"
+    }
+  ]
+}
